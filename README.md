@@ -1,4 +1,4 @@
-**SonarQube Setup and Code Analysis Documentation**
+# SonarQube Setup and Code Analysis Documentation
 
 This documentation explains how to:
 Deploy SonarQube on an AWS EC2 Instance
